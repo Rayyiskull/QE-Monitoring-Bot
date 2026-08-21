@@ -1,0 +1,16 @@
+# Secrets & local-only config — jangan pernah commit ini
+config.py
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# DB local (kalau sqlite dipakai buat testing)
+*.db
+*.sqlite3
+
+# OS/editor junk
+.DS_Store

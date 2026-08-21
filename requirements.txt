@@ -1,0 +1,12 @@
+# QE Report Telegram Bot — dependencies
+#
+# job-queue extra dibutuhkan buat rekap pagi 09:30 WIB & reminder tiket
+# nyangkut (>48 jam) — tanpa ini, JobQueue app.job_queue akan None.
+python-telegram-bot[job-queue]>=21.0
+
+# Database layer (db.py) — sesuaikan kalau db.py pakai driver lain.
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9
+
+# Buat load config.py dari .env kalau kamu pakai python-dotenv di sana.
+python-dotenv>=1.0
