@@ -8,7 +8,7 @@ Telegram bot untuk pelaporan Quality Enhancement (Preventif/Relokasi) fiber opti
 - `requirements.txt` — dependency Python
 - `Manual_Book_QE_Report_Bot.docx` — dokumentasi lengkap (setup, alur kerja, command)
 
-`db.py` dan `config.py` **tidak** disertakan di sini — keduanya spesifik ke server/kredensial kamu sendiri (token bot, ID grup, koneksi database). Cara bikin keduanya ada di manual book.
+`database` dan `config` **tidak** disertakan di sini — keduanya spesifik ke server/kredensial sendiri (token bot, ID grup, koneksi database). Cara bikin keduanya ada di manual book.
 
 ## Command
 
@@ -27,7 +27,7 @@ cd <repo>
 pip install -r requirements.txt --break-system-packages
 ```
 
-Lalu buat `config.py` dan `db.py` sesuai panduan di manual book, lalu jalankan:
+Lalu buat `config` dan `database` sesuai panduan di manual book, lalu jalankan:
 
 ```bash
 python bot.py
